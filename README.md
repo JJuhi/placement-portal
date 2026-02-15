@@ -1,16 +1,104 @@
-# React + Vite
+# 🏥 Student Clinical Placement Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application built using React that simulates a clinical placement management system for students and administrators.
 
-Currently, two official plugins are available:
+This project demonstrates frontend engineering skills including UI implementation, routing, responsive design, state management, and clean component architecture.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+🔗 https://your-vercel-link.vercel.app
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📖 Project Overview
+
+The Student Clinical Placement Portal allows:
+
+### 👩‍🎓 Students to:
+- Upload required placement documents
+- Track document approval status
+- View placement progress
+- Manage profile information
+
+### 👩‍💼 Admins to:
+- Review student document submissions
+- Approve / Reject documents
+- Monitor compliance status
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- React Router
+- JavaScript (ES6+)
+- CSS3 (Flexbox, Responsive Design)
+- Git & GitHub
+- Deployed on Vercel
+
+---
+
+## ✨ Features Implemented
+
+- Responsive dashboard layout
+- Sidebar navigation with routing
+- Document upload interface
+- Status tracking with badges (Approved / Pending / Rejected)
+- Success message state handling
+- Role-based dashboards (Student / Admin)
+- Clean component-based architecture
+- Mobile responsive design
+
+---
+
+## 📂 Folder Structure
+
+src/
+├── components/
+├── pages/
+├── styles/
+├── data/
+├── App.jsx
+└── main.jsx
+
+
+---
+
+## 📱 Responsiveness
+
+The layout adapts across:
+- Desktop
+- Tablet
+- Mobile devices
+
+Implemented using CSS Flexbox and media queries.
+
+---
+
+## 🔮 Future Improvements
+
+- Backend integration (Node.js / Express)
+- File upload storage (Cloudinary / AWS S3)
+- Authentication & Protected Routes
+- Admin review table with dynamic state updates
+- Accessibility enhancements (W3C standards)
+- Performance optimization & Lighthouse improvements
+
+---
+
+## 🎯 Purpose
+
+This project was built to demonstrate frontend development skills for internship and product-based roles, focusing on clean UI, maintainable code, and scalable structure.
+
+---
+
+## 👩‍💻 Author
+
+Juhi Kumari  
+Computer Science Engineering  
+Kolkata, India  
+
+GitHub: https://github.com/JJuhi  
+LinkedIn: https://www.linkedin.com/in/juhi001
